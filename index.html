@@ -49,8 +49,17 @@ archaeology, Cedric Price, Medikit, Domestikit and Edukit.">
   text-decoration: none;
   color: #fff;
 }
+ 
+.tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: opacity 0.25s ease;
+}
 
-    .tile img {
+.tile video {
   display: block;
   width: 100%;
   height: 100%;
@@ -62,12 +71,10 @@ archaeology, Cedric Price, Medikit, Domestikit and Edukit.">
   transform: scale(1.08);
 }
 
-      transition: opacity 0.25s ease;
-    }
-
-    .tile:hover img {
-      opacity: 0.82;
-    }
+.tile:hover img,
+.tile:hover video {
+  opacity: 0.82;
+}
 
     .number {
       position: absolute;
@@ -223,9 +230,19 @@ archaeology, Cedric Price, Medikit, Domestikit and Edukit.">
    <a class="tile tile-13"
    href="viewer-13.html">
 
-   <img
-      src="images/fantasia/tile-13/item_27486.jpg"
-      alt="Hucknall Transfer Area">
+  <video
+    autoplay
+    loop
+    muted
+    playsinline
+    preload="metadata"
+    poster="images/fantasia/tile-13/item_27486.jpg">
+
+    <source
+      src="images/fantasia/tile-13/hucknall-transfer-area.mp4"
+      type="video/mp4">
+
+</video>
 
    <span class="number">13</span>
 </a>
